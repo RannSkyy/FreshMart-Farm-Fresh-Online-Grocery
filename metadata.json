@@ -1,0 +1,6 @@
+{
+  "name": "FreshMart — Farm-Fresh Online Grocery",
+  "description": "Shop farm-fresh fruits, vegetables, dairy, bakery, meat, and daily essentials with same-day delivery at FreshMart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
